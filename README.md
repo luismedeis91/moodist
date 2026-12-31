@@ -15,7 +15,7 @@
 
 ## Features
 
-- 84 curated ambient sounds you can layer into custom soundscapes.
+- 85 curated ambient sounds you can layer into custom soundscapes.
 - Smooth fade transitions on play/stop and sleep timer shutdown.
 - Shareable mixes via URL with one-click import.
 - Presets to save, rename, delete, and instantly reapply mixes.

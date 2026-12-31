@@ -7,7 +7,11 @@ import { BsFillKeyboardFill } from 'react-icons/bs/index';
 import { FaKeyboard, FaClock, FaFan } from 'react-icons/fa/index';
 import { MdSmartToy, MdWaterDrop, MdRadio } from 'react-icons/md/index';
 import { TbBowlFilled, TbWiper } from 'react-icons/tb/index';
-import { RiFilePaper2Fill, RiBubbleChartFill } from 'react-icons/ri/index';
+import {
+  RiFilePaper2Fill,
+  RiBookOpenFill,
+  RiBubbleChartFill,
+} from 'react-icons/ri/index';
 import { BiSolidDryer } from 'react-icons/bi/index';
 import { IoIosRadio } from 'react-icons/io/index';
 import { PiVinylRecord } from 'react-icons/pi/index';
@@ -37,6 +41,12 @@ export const things: Category = {
       id: 'paper',
       label: 'Paper',
       src: getAssetPath('/sounds/things/paper.mp3'),
+    },
+    {
+      icon: <RiBookOpenFill />,
+      id: 'page-turning',
+      label: 'Page Turning',
+      src: getAssetPath('/sounds/things/page-turning.mp3'),
     },
     {
       icon: <FaClock />,
